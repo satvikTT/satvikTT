@@ -1,0 +1,69 @@
+{
+  "name": "Satvik Bhagat",
+  "username": "satvikTT",
+  "subtitle": "M.Tech in AI  ·  IIT Kharagpur  ·  India",
+  "about": [
+    [
+      "HEAD → main",
+      "I study why language models agree on wrong answers."
+    ],
+    [
+      "lab/debate",
+      "I test this with Llama, Qwen and Gemma on Ollama."
+    ],
+    [
+      "ai-ids",
+      "SHAP and LIME explain why my detector flags traffic."
+    ],
+    [
+      "lab/ollama",
+      "My local AI tool maps findings to OWASP and NIST controls."
+    ],
+    [
+      "init",
+      "B.Tech in CSE (Cyber Security) · NFSU Delhi"
+    ]
+  ],
+  "stack": [
+    [
+      "python",
+      "Python",
+      "#ffcf54"
+    ],
+    [
+      "ollama",
+      "Ollama",
+      "#f8f8f8"
+    ],
+    [
+      "pytorch",
+      "PyTorch",
+      "#ff543a"
+    ],
+    [
+      "flask",
+      "Flask",
+      "#eeeeef"
+    ],
+    [
+      "react",
+      "React",
+      "#62d8f8"
+    ],
+    [
+      "linux",
+      "Linux",
+      "#faf3de"
+    ],
+    [
+      "git",
+      "Git",
+      "#ef5134"
+    ],
+    [
+      "splunk",
+      "Splunk",
+      "#70cd47"
+    ]
+  ]
+}
